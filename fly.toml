@@ -1,0 +1,14 @@
+# fly.toml app configuration file
+# Polling Telegram bot — no HTTP service.
+app = 'prayer-times-my'
+primary_region = 'sin'
+
+[build]
+
+[[mounts]]
+  source = 'bot_data'
+  destination = '/data'
+
+[[vm]]
+  memory = '256mb'
+  cpus = 1
